@@ -1,59 +1,39 @@
-# Maxence
+# Maxence Bourragué — Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.6.
+Mon portfolio de développeur full stack, en ligne sur **[bourrague.pro](https://bourrague.pro)**.
 
-## Development server
+Angular côté front, Java/Spring Boot côté back. Le site présente mon parcours, ma stack et une sélection de projets.
 
-To start a local development server, run:
+## Stack
 
-```bash
-ng serve
-```
+- **Angular 19** (composants standalone)
+- **Tailwind CSS** + **PrimeNG** / PrimeIcons
+- **GitHub Actions** → déploiement automatique sur **GitHub Pages** à chaque push sur `main`
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Sections
 
-## Code scaffolding
+- **Hero** : présentation
+- **Compétences** : stack principale et technos du quotidien
+- **Projets** : Boorise, ClearBoot, schema2md…
+- **Contact**
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Lancer en local
 
 ```bash
-ng generate --help
+npm install
+npm start
 ```
 
-## Building
+Le site tourne sur `http://localhost:4200/`.
 
-To build the project run:
+## Build
 
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Les fichiers sont générés dans `dist/maxence/browser`.
 
-## Running unit tests
+## Déploiement
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Le workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) build l'app et la publie sur la branche `gh-pages`. Le domaine `bourrague.pro` est configuré via `public/CNAME`.
